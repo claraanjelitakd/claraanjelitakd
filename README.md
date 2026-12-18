@@ -80,14 +80,16 @@ Most of my work is in **Laravel, CodeIgniter and Vue**, with APIs in **.NET and 
 <h3><a href="https://github.com/claraanjelitakd/Backend-Linguedu-Server">LinguEdu</a></h3>
 <sub><b>LANGUAGE-COURSE LMS</b></sub>
 <p>A learning platform for language courses. Students buy courses, study videos and theory, take quizzes, level up and finish with a certification test. The frontend talks to the backend through a REST API.</p>
-<p><sub><b>My part</b> · Top contributor on the team. Mine: <a href="https://github.com/claraanjelitakd/Front-End-LinguEdu">Frontend</a> · <a href="https://github.com/claraanjelitakd/Backend-Linguedu-Server">Backend</a>. Team repos: <a href="https://github.com/Adhioffc/FE_LinguEdu">FE_LinguEdu</a> · <a href="https://github.com/Adhioffc/Server_LinguEdu">Server_LinguEdu</a>.</sub></p>
+<p><sub><b>My part</b> · Top contributor on the team, across both frontend and backend.</sub></p>
+<p><sub><b>Frontend</b> · <a href="https://github.com/claraanjelitakd/Front-End-LinguEdu">Front-End-LinguEdu</a> · <a href="https://github.com/Adhioffc/FE_LinguEdu">FE_LinguEdu (team)</a><br/><b>Backend</b> · <a href="https://github.com/claraanjelitakd/Backend-Linguedu-Server">Backend-Linguedu-Server</a> · <a href="https://github.com/Adhioffc/Server_LinguEdu">Server_LinguEdu (team)</a></sub></p>
 <p><img src="https://img.shields.io/badge/Laravel-FFE1EA?style=flat-square&logo=laravel&logoColor=C2185B" /> <img src="https://img.shields.io/badge/Blade-FFE1EA?style=flat-square&logo=laravel&logoColor=C2185B" /> <img src="https://img.shields.io/badge/PostgreSQL-DFF1FF?style=flat-square&logo=postgresql&logoColor=1F6FB2" /> <img src="https://img.shields.io/badge/REST_API-FFE8D6?style=flat-square" /></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/claraanjelitakd/EcommercePelacakanPaket">E-commerce & Shipment Tracking</a></h3>
 <sub><b>WITH ALTERA CORP</b></sub>
 <p>Built in collaboration with Altera Corp: an e-commerce system with package tracking, a shipment-processing admin panel, and the backend services behind them.</p>
-<p><sub><b>My part</b> · Frontend work on users, roles, branches and app mapping. <a href="https://github.com/dedenko1/client_e-commerce">Client</a> · <a href="https://github.com/dedenko1/server_e-commerce">Server</a> · <a href="https://github.com/Altera-Corp/Shipment-Processing-Admin-Management-System">Shipment admin</a> · <a href="https://github.com/Altera-Corp/shipment-management-backend">Shipment backend</a> (private repos). Public copy: <a href="https://github.com/claraanjelitakd/EcommercePelacakanPaket">EcommercePelacakanPaket</a>.</sub></p>
+<p><sub><b>My part</b> · Frontend work on users, roles, branches and app mapping.</sub></p>
+<p><sub><b>Frontend</b> · <a href="https://github.com/dedenko1/client_e-commerce">client_e-commerce</a> · <a href="https://github.com/Altera-Corp/Shipment-Processing-Admin-Management-System">Shipment admin</a> · <a href="https://github.com/claraanjelitakd/EcommercePelacakanPaket">EcommercePelacakanPaket (public copy)</a><br/><b>Backend</b> · <a href="https://github.com/dedenko1/server_e-commerce">server_e-commerce</a> · <a href="https://github.com/Altera-Corp/shipment-management-backend">shipment-management-backend</a><br/><i>Client, server and Altera Corp repos are private.</i></sub></p>
 <p><img src="https://img.shields.io/badge/React-DFF1FF?style=flat-square&logo=react&logoColor=1F6FB2" /> <img src="https://img.shields.io/badge/Tailwind-DDF5EA?style=flat-square&logo=tailwindcss&logoColor=1E8A5A" /> <img src="https://img.shields.io/badge/Node.js-DDF5EA?style=flat-square&logo=nodedotjs&logoColor=1E8A5A" /> <img src="https://img.shields.io/badge/REST_API-FFE8D6?style=flat-square" /></p>
 </td>
 </tr>
