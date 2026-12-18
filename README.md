@@ -62,13 +62,13 @@ I'm an information systems student at Universitas Kristen Duta Wacana (UKDW), Yo
 </tr>
 <tr>
 <td width="32%" valign="top">
-<h3><a href="https://github.com/JooshuaAnd/SIM-RSUD-">SIM Diklat RSUD</a></h3>
+<h3><a href="https://github.com/JooshuaAnd/SIM-RSUD-">SIM Diklat RSUD Kota Yogyakarta</a></h3>
 <sub><b>HOSPITAL INFORMATION SYSTEM · 100+ COMMITS</b></sub>
 <p><sub><b>My part</b><br/>Admin and participant interfaces, notifications, feedback exports, and the full user manual for training admins. The first version is <a href="https://github.com/claraanjelitakd/SIM-DIKLAT-RSUD">SIM-DIKLAT-RSUD</a>, built with the team at <a href="https://github.com/mariokevinkk/simdiklatkp">simdiklatkp</a> (7 merged pull requests).</sub></p>
 <p><img src="https://img.shields.io/badge/CodeIgniter_4-FFEDE6?style=flat-square&logo=codeigniter&logoColor=B4532A&labelColor=FFEDE6&color=FFEDE6" alt="CodeIgniter 4" /> <img src="https://img.shields.io/badge/PHP-EFE7FB?style=flat-square&logo=php&logoColor=6B4BA1&labelColor=EFE7FB&color=EFE7FB" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-EFE7FB?style=flat-square&logo=mysql&logoColor=6B4BA1&labelColor=EFE7FB&color=EFE7FB" alt="MySQL" /> <img src="https://img.shields.io/badge/Docker-FCE4EC?style=flat-square&logo=docker&logoColor=B4235C&labelColor=FCE4EC&color=FCE4EC" alt="Docker" /> <img src="https://img.shields.io/badge/Black--box_testing-FCE4EC?style=flat-square&labelColor=FCE4EC&color=FCE4EC" alt="Black-box testing" /></p>
 </td>
 <td width="68%" valign="top">
-<p>An education and training information system for a regional public hospital. Three applications live under one login, one for each job the training department does.</p>
+<p>An education and training information system for RSUD Kota Yogyakarta, the city's public hospital. Three applications live under one login, one for each job the training department does.</p>
 <ul><li><b>Pelatihan (staff training).</b> Works like an LMS: course catalog, registration and payment verification, My Learning, grading, session feedback with ratings, certificates, and SKP credit categories that health workers need for their licence.</li><li><b>Pendidikan (clinical placements).</b> Partner schools submit placement requests and MoU documents, clinical instructors manage rooms, tasks and student logbooks, and students see their final grades.</li><li><b>Riset (research).</b> Researchers apply for research permits, admins issue letters and review submissions, and publications are tracked to the end.</li><li><b>Tested before handover.</b> Black-box testing with Boundary Value Analysis and State Transition testing, unit tests for data integrity, security and validation, and Docker for deployment.</li></ul>
 </td>
 </tr>
