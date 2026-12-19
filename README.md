@@ -122,7 +122,7 @@ I'm an information systems student at Universitas Kristen Duta Wacana (UKDW), Yo
 </tr>
 <tr>
 <td width="32%" valign="top">
-<h3><a href="https://github.com/claraanjelitakd/Project-SiTokoPerak-Kota-Gedhe">SiTokoPerak Kotagede</a></h3>
+<h3><a href="https://github.com/claraanjelitakd/sitokoperak-kotagede#readme">SiTokoPerak Kotagede</a></h3>
 <sub><b>COMMUNITY COLLABORATION · UKDW × KOTAGEDE</b></sub>
 <p><sub><b>My part</b><br/>Wrote most of the final version: the reporting module, exports, dashboards and data mapping. Final team repo: <a href="https://github.com/JooshuaAnd/Project_SiTokoPerak">JooshuaAnd/Project_SiTokoPerak</a>.</sub></p>
 <p><img src="https://img.shields.io/badge/Laravel-FCE4EC?style=flat-square&logo=laravel&logoColor=B4235C&labelColor=FCE4EC&color=FCE4EC" alt="Laravel" /> <img src="https://img.shields.io/badge/MySQL-EFE7FB?style=flat-square&logo=mysql&logoColor=6B4BA1&labelColor=EFE7FB&color=EFE7FB" alt="MySQL" /> <img src="https://img.shields.io/badge/Chart.js-FFEDE6?style=flat-square&logo=chartdotjs&logoColor=B4532A&labelColor=FFEDE6&color=FFEDE6" alt="Chart.js" /> <img src="https://img.shields.io/badge/JavaScript-FFEDE6?style=flat-square&logo=javascript&logoColor=B4532A&labelColor=FFEDE6&color=FFEDE6" alt="JavaScript" /></p>
